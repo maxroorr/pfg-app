@@ -6,6 +6,8 @@
 
 # PFG Android App
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2600&pause=900&color=F5B806&center=true&vCenter=true&width=720&lines=Buy.+Stake.+Build+Your+PFG+Team.;The+Live+Platform+In+Your+Pocket;Every+Update+Reaches+You+Instantly" alt="Buy. Stake. Build Your PFG Team. · The Live Platform In Your Pocket · Every Update Reaches You Instantly"></p>
+
 **The official Android app for [Prize Fund Global](https://pfgchain.com) — the live PFG platform in a fast native shell.**
 
 <a href="https://github.com/maxroorr/pfg-app/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20APK-F5B806?style=for-the-badge&logo=android&logoColor=040A1C&labelColor=0B1226" alt="Download the latest APK"></a>
@@ -64,7 +66,7 @@
 
 <br>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040A1C,100:F5B806&height=140&section=footer&text=PFG%20Global&fontSize=26&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="">
 
 <div align="center">
 <sub>Developed by <a href="https://github.com/maxroorr">Masroor Shahani</a> for Prize Fund Global · <a href="https://pfgchain.com">pfgchain.com</a></sub>
